@@ -1,10 +1,7 @@
 name: Daily Soccer Predictions
 
 on:
-  schedule:
-    # 毎日 日本時間 06:00（UTC 21:00）と 18:00（UTC 09:00）に実行
-    - cron: "0 21 * * *"
-    - cron: "0 9 * * *"
+  # 定時実行は停止（新サイト soccer-yosou に移行したため）。手動実行だけ残す
   workflow_dispatch:
 
 permissions:
